@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: #f7f8f6;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #5b9b76;
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #173a2d;
+  background: #d9edaa;
+}
